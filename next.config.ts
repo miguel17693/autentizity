@@ -2,12 +2,12 @@ import type { NextConfig } from "next";
 
 const csp = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.vercel.live",
+  "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.vercel.live https://www.googletagmanager.com",
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "img-src 'self' data: blob: https:",
   "font-src 'self' https://fonts.gstatic.com",
   "frame-src https://www.youtube.com https://www.youtube-nocookie.com",
-  "connect-src 'self' https://*.vercel-storage.com https://*.blob.vercel-storage.com",
+  "connect-src 'self' https://*.vercel-storage.com https://*.blob.vercel-storage.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com",
   "media-src 'self'",
   "object-src 'none'",
   "base-uri 'self'",

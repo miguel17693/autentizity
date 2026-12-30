@@ -301,6 +301,7 @@ interface EcosistemaEntity {
 - **Caché ISR**: toda mutación de contenido público llama a `revalidatePublicContent()` justo antes de responder con éxito
 - **Fechas**: `startDate`/`endDate` se guardan sin zona (`YYYY-MM-DDTHH:mm`) y se interpretan como hora de Madrid (`Europe/Madrid`); usar `@/lib/dates` y `formatDate`/`formatDateTime`, nunca `new Date(e.startDate)` directo
 - **Imágenes**: el optimizador de `next/image` solo acepta rutas locales y Vercel Blob (`images.remotePatterns`). Toda `<Image>` con URL de la BD debe llevar `unoptimized={!isOptimizableImage(src)}` (`@/lib/images`) para que las URLs externas (p. ej. imgur) las cargue el navegador directamente (CSP `img-src https:`)
+- **Analítica**: GA4 (`G-W9RW65D64S`, propiedad `572018234` de la cuenta GA «Milamar») solo se carga si el visitante acepta el banner de cookies. Consent Mode por defecto `denied` en `src/lib/consent.ts` (`CONSENT_INLINE_SCRIPT` + `CookieBanner` en el layout público); la CSP de `next.config.ts` permite `www.googletagmanager.com` y `*.google-analytics.com`. El botón «Cambiar mis preferencias de cookies» de `/cookies` reabre el banner y borra `_ga*`.
 - **Sin comentarios** en el código a menos que sea estrictamente necesario
 - **NO crear archivos .md de documentación** a menos que se pida explícitamente
 

@@ -200,7 +200,7 @@ export const cookiePolicy: ComplianceDocument = {
   blocks: [
     {
       eyebrow: "Versión en español",
-      updated: "Última actualización 27 de julio de 2026",
+      updated: "Última actualización 30 de diciembre de 2026",
       sections: [
         {
           title: "1. Qué son las cookies",
@@ -220,13 +220,16 @@ export const cookiePolicy: ComplianceDocument = {
         {
           title: "3. Cookies utilizadas en este sitio web",
           paragraphs: [
-            "Esta sección deberá completarse con el inventario real de cookies de la web. Como mínimo, debería incluir: nombre de la cookie, proveedor, finalidad, duración y tipo.",
+            "Cookies técnicas propias (siempre activas, no requieren consentimiento): admin_session (sesión del panel de administración, httpOnly, 8 horas), admin_ui (indicador de sesión de administrador) y las cookies de vista previa de borradores de Next.js (__prerender_bypass, __next_preview_data), que solo se crean cuando un administrador activa la vista previa.",
+            "Almacenamiento local del navegador (no son cookies): autentizity-cookie-consent guarda tu decisión sobre las cookies de análisis y autentizity-fondo recuerda la variante de fondos blancos durante la sesión.",
+            "Cookies analíticas de terceros (solo con tu consentimiento): Google Analytics 4, prestado por Google Ireland Limited, instala _ga y _ga_W9RW65D64S con una duración de 2 años para medir visitas y páginas vistas de forma agregada. Si las rechazas, no se instala ninguna y la web funciona igual.",
           ],
         },
         {
-          title: "4. Texto provisional si aún no se ha auditado la web",
+          title: "4. Consentimiento y configuración",
           paragraphs: [
-            "Actualmente, el sitio web utiliza cookies técnicas necesarias para el funcionamiento básico del sitio. Si en el futuro se incorporan cookies analíticas, de personalización o de terceros no exentas, se solicitará el consentimiento previo del usuario y esta política será actualizada.",
+            "Las cookies analíticas no se cargan hasta que aceptas el banner de cookies. Al rechazarlas no se instala ninguna cookie de medición ni se envía información a Google.",
+            "Puedes cambiar o retirar tu decisión en cualquier momento con el botón «Cambiar mis preferencias de cookies» de esta página; al hacerlo se eliminan las cookies analíticas existentes.",
           ],
         },
         {
@@ -250,14 +253,15 @@ export const cookiePolicy: ComplianceDocument = {
         {
           title: "8. Transferencias internacionales y actualizaciones",
           paragraphs: [
-            "Si se utilizan servicios de terceros con transferencias internacionales, deberá informarse de ello junto con las garantías aplicables. Esta política podrá actualizarse cuando cambien las cookies utilizadas, la normativa o la configuración del sitio.",
+            "El proveedor de analítica (Google) puede tratar datos fuera del Espacio Económico Europeo al amparo del Marco de Privacidad de Datos UE-EE. UU. o de otras garantías equivalentes.",
+            "Esta política podrá actualizarse cuando cambien las cookies utilizadas, la normativa o la configuración del sitio.",
           ],
         },
       ],
     },
     {
       eyebrow: "English version",
-      updated: "Last updated 27 July 2026",
+      updated: "Last updated 30 December 2026",
       sections: [
         {
           title: "1. What are cookies",
@@ -277,13 +281,16 @@ export const cookiePolicy: ComplianceDocument = {
         {
           title: "3. Cookies used on this website",
           paragraphs: [
-            "This section should be completed with the website’s actual cookie inventory. At a minimum, it should include: cookie name, provider, purpose, duration, and type.",
+            "First-party technical cookies (always active, no consent required): admin_session (admin panel session, httpOnly, 8 hours), admin_ui (admin session indicator) and Next.js draft preview cookies (__prerender_bypass, __next_preview_data), which are only created when an administrator enables preview.",
+            "Browser local storage (not cookies): autentizity-cookie-consent stores your analytics cookie decision and autentizity-fondo remembers the white-background variant for the session.",
+            "Third-party analytics cookies (only with your consent): Google Analytics 4, provided by Google Ireland Limited, sets _ga and _ga_W9RW65D64S for 2 years to measure visits and page views in aggregate. If you reject them, no analytics cookie is set and the website works the same.",
           ],
         },
         {
-          title: "4. Suggested interim wording if the website has not yet been audited",
+          title: "4. Consent and settings",
           paragraphs: [
-            "At present, this website uses technical cookies necessary for the basic operation of the site. If analytics, preference, or non-exempt third-party cookies are added in the future, user consent will be obtained in advance and this policy will be updated accordingly.",
+            "Analytics cookies are not loaded until you accept the cookie banner. If you reject them, no measurement cookie is installed and no information is sent to Google.",
+            "You can change or withdraw your decision at any time with the “Change my cookie preferences” button on this page; doing so deletes existing analytics cookies.",
           ],
         },
         {
@@ -307,7 +314,8 @@ export const cookiePolicy: ComplianceDocument = {
         {
           title: "8. International transfers and updates",
           paragraphs: [
-            "If third-party services involving international transfers are used, this must be disclosed together with the applicable safeguards. This policy may be updated whenever the cookies used, the law, or the website configuration changes.",
+            "The analytics provider (Google) may process data outside the European Economic Area under the EU-US Data Privacy Framework or other equivalent safeguards.",
+            "This policy may be updated whenever the cookies used, the law, or the website configuration changes.",
           ],
         },
       ],
